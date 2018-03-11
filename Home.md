@@ -1,6 +1,6 @@
-Dobrodošli v Wiki Kaninskega GitHuba
-Benvenuti nel wiki del GitHub di Canin
-Welcome to the Kanin GitHub
+# Dobrodošli v Wiki Kaninskega GitHuba
+# Benvenuti nel wiki del GitHub di Canin
+# Welcome to the Kanin GitHub
 
 Instructions and descriptions of the workings of this site will ideally be in three languages (eventually).
 Sčasoma naj bi vsa navodila, opisi in pojasnila o delovanju te strani obstajali v treh jezikih.
